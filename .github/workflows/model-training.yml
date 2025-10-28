@@ -74,7 +74,7 @@ jobs:
           python scripts/create_model_card.py --model_path model_output --output model_card.md
 
       - name: Upload model card
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: model-card
           path: model_card.md
